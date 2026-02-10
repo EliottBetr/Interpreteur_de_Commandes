@@ -61,7 +61,7 @@ int main() {
     TableVariables mesVariables;
     string saisie;
 
-    cout << "=== INTERPRETEUR SIMPLE ===" << endl;
+    cout << "INTERPRETEUR SIMPLE" << endl;
     cout << "Format: var=((A+B)*C)" << endl;
     cout << "Tapez 'fin' pour quitter." << endl;
 

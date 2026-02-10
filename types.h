@@ -11,8 +11,8 @@ struct Noeud {
     int valeur;
     char symbole;
     
-    Noeud* gauche;  // Fils gauche
-    Noeud* droit;   // Fils droit
+    Noeud* gauche;
+    Noeud* droit;
 };
 
 inline Noeud* creerNoeud(int t) {
